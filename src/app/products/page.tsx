@@ -151,7 +151,7 @@ export default function ProductsPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <a
-                href="tel:+919888118677"
+                href="tel:+919996484408"
                 className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-white font-body text-sm rounded-full hover:bg-primary-light transition-colors duration-300"
               >
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -160,7 +160,7 @@ export default function ProductsPage() {
                 Call Us
               </a>
               <a
-                href="mailto:mstraders937@gmail.com"
+                href="mailto:contact.mstrader@gmail.com"
                 className="inline-flex items-center gap-2 px-6 py-3 border-2 border-primary text-primary font-body text-sm rounded-full hover:bg-primary hover:text-white transition-all duration-300"
               >
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">

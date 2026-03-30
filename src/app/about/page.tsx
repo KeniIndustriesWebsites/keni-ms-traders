@@ -244,13 +244,13 @@ export default function AboutPage() {
               We&apos;d love to tell you more about our collections, process, and how we can help you find the perfect outfit. Reach out anytime.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:+919888118677" className="inline-flex items-center justify-center gap-2 px-8 py-3 bg-primary text-white font-body text-sm rounded-full hover:bg-primary-light transition-colors duration-300">
+              <a href="tel:+919996484408" className="inline-flex items-center justify-center gap-2 px-8 py-3 bg-primary text-white font-body text-sm rounded-full hover:bg-primary-light transition-colors duration-300">
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
                 </svg>
-                +91 98881 18677
+                +91 99964 84408 / +91 74949 98457
               </a>
-              <a href="mailto:mstraders937@gmail.com" className="inline-flex items-center justify-center gap-2 px-8 py-3 border-2 border-primary text-primary font-body text-sm rounded-full hover:bg-primary hover:text-white transition-all duration-300">
+              <a href="mailto:contact.mstrader@gmail.com" className="inline-flex items-center justify-center gap-2 px-8 py-3 border-2 border-primary text-primary font-body text-sm rounded-full hover:bg-primary hover:text-white transition-all duration-300">
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
                 </svg>

@@ -58,7 +58,7 @@ export default function Navbar() {
               </Link>
             ))}
             <a
-              href="tel:+919888118677"
+              href="tel:+919996484408"
               className="inline-flex items-center gap-2 px-5 py-2.5 bg-gold text-primary-dark font-body font-semibold text-sm rounded-full hover:bg-gold-light hover:shadow-[0_0_20px_rgba(201,168,76,0.3)] transition-all duration-300"
             >
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -70,7 +70,7 @@ export default function Navbar() {
 
           <div className="md:hidden flex items-center gap-3">
             <a
-              href="tel:+919888118677"
+              href="tel:+919996484408"
               className="inline-flex items-center gap-1.5 px-4 py-2 bg-gold text-primary-dark font-body font-semibold text-xs rounded-full hover:bg-gold-light transition-all duration-300"
             >
               <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">

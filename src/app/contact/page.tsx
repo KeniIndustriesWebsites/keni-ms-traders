@@ -39,7 +39,7 @@ export default function ContactPage() {
             {/* Phone */}
             <AnimatedSection delay={0}>
               <a
-                href="tel:+919888118677"
+                href="tel:+919996484408"
                 className="block p-8 rounded-2xl bg-white border border-rose/30 hover:border-gold/50 hover:shadow-xl hover:-translate-y-1.5 text-center transition-all duration-300 group"
               >
                 <div className="w-16 h-16 mx-auto mb-5 rounded-2xl bg-gradient-to-br from-primary/10 to-gold/10 flex items-center justify-center group-hover:from-primary/20 group-hover:to-gold/20 transition-colors duration-300">
@@ -48,7 +48,8 @@ export default function ContactPage() {
                   </svg>
                 </div>
                 <h3 className="text-lg font-heading font-semibold text-charcoal mb-2">Call Us</h3>
-                <p className="text-primary font-body font-medium text-lg">+91 98881 18677</p>
+                <p className="text-primary font-body font-medium text-lg">+91 99964 84408</p>
+                <p className="text-primary font-body font-medium text-lg">+91 74949 98457</p>
                 <p className="text-xs text-charcoal/40 font-body mt-2">Mon - Sat, 10 AM - 7 PM</p>
               </a>
             </AnimatedSection>
@@ -56,7 +57,7 @@ export default function ContactPage() {
             {/* Email */}
             <AnimatedSection delay={0.1}>
               <a
-                href="mailto:mstraders937@gmail.com"
+                href="mailto:contact.mstrader@gmail.com"
                 className="block p-8 rounded-2xl bg-white border border-rose/30 hover:border-gold/50 hover:shadow-xl hover:-translate-y-1.5 text-center transition-all duration-300 group"
               >
                 <div className="w-16 h-16 mx-auto mb-5 rounded-2xl bg-gradient-to-br from-primary/10 to-gold/10 flex items-center justify-center group-hover:from-primary/20 group-hover:to-gold/20 transition-colors duration-300">
@@ -65,7 +66,7 @@ export default function ContactPage() {
                   </svg>
                 </div>
                 <h3 className="text-lg font-heading font-semibold text-charcoal mb-2">Email Us</h3>
-                <p className="text-primary font-body font-medium">mstraders937@gmail.com</p>
+                <p className="text-primary font-body font-medium">contact.mstrader@gmail.com</p>
                 <p className="text-xs text-charcoal/40 font-body mt-2">We reply within 24 hours</p>
               </a>
             </AnimatedSection>
